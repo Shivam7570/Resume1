@@ -16,3 +16,10 @@ If you are developing a production application, we recommend using TypeScript wi
 this is use to add url remotly=== git remote set-url origin https://github.com/Shivam7570/Resume1.git
 that check your repo ===git remote -v
 git push -u origin main
+git clone https://github.com/Shivam7570/Resume1.git
+
+git add .
+
+git commit -m "your message"
+
+git push
